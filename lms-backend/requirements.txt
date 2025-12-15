@@ -1,0 +1,31 @@
+# Essential Requirements for Django 5.x and DRF 3.x
+Django>=5.2,<6.0
+djangorestframework>=3.16.0,<4.0
+asgiref>=3.8.1       # Django dependency
+sqlparse>=0.5.3      # Django dependency
+pytz>=2025.2         # Time zone support
+python-dateutil>=2.8.2 # Date utility
+
+# Content Processing & Rendering
+markdown>=3.6        # Processing and rendering Markdown text
+bleach>=6.1.0        # HTML content sanitization
+setuptools>=69.2.0   # bleach dependency
+
+# Django Admin Enhancement
+django-nested-admin>=3.2.3 # Improves inline editing in the Django Admin
+
+# Image Processing
+Pillow>=10.4.0         # Image manipulation library (required by django-imagekit)
+django-imagekit>=6.0.0 # Dynamic image processing and thumbnail generation
+
+# Common DRF/API Extensions
+djangorestframework_simplejwt>=5.5.0
+django-cors-headers>=4.7.0
+django-filter>=25.1
+drf-yasg>=1.21.10    # Swagger/OpenAPI documentation
+
+# Other Application-Specific Needs
+psycopg2-binary>=2.9.10  # Database driver (PostgreSQL)
+requests>=2.32.3
+urllib3>=1.26.20
+python-dotenv>=1.0.0
